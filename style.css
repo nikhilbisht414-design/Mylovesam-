@@ -1,0 +1,83 @@
+
+body {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  text-align: center;
+  width: 90%;
+  max-width: 360px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1 { color: #ff2e63; }
+h2 { color: #ff6f91; }
+
+p {
+  color: #444;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.photos {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.photos img {
+  width: 90px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+button {
+  background: #ff2e63;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+.no { background: #aaa; }
+
+.hidden { display: none; }
+
+#result {
+  margin-top: 15px;
+  color: #ff2e63;
+  font-size: 17px;
+}
+
+.sign {
+  margin-top: 20px;
+  color: #555;
+  font-style: italic;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 22px;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}

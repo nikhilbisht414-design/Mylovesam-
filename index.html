@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Samruddhi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="love.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <h2>Samruddhi 💕</h2>
+
+  <div class="photos">
+    <img src="pic1.jpg">
+    <img src="pic2.jpg">
+    <img src="pic3.jpg">
+  </div>
+
+  <p>
+    Samruddhi,<br>
+    loving you is the most beautiful part of my life.
+    You are my today, my tomorrow, my forever. 💖
+  </p>
+
+  <button onclick="startLove()">Tap here my love 💝</button>
+
+  <div id="proposal" class="hidden">
+    <h3>Will you be my Valentine forever? 💍</h3>
+    <button class="yes" onclick="yesClicked()">YES ❤️</button>
+    <button class="no" onmouseover="moveNo()">NO 🙈</button>
+  </div>
+
+  <h3 id="result"></h3>
+
+  <p class="sign">— Forever yours,<br><b>Nikhil ❤️</b></p>
+</div>
+
+<script>
+  function startLove() {
+    document.getElementById("bgMusic").play();
+    document.getElementById("proposal").classList.remove("hidden");
+  }
+
+  function yesClicked() {
+    document.getElementById("result").innerText =
+      "She said YES 😍❤️ I Love You Samruddhi 💍";
+  }
+
+  function moveNo() {
+    const btn = document.querySelector(".no");
+    btn.style.position = "absolute";
+    btn.style.left = Math.random() * 200 + "px";
+    btn.style.top = Math.random() * 200 + "px";
+  }
+
+  setInterval(() => {
+    const heart = document.createElement("span");
+    heart.innerHTML = "❤️";
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }, 600);
+</script>
+
+</body>
+</html>
